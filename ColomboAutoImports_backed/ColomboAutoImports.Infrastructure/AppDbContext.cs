@@ -9,11 +9,18 @@ namespace ColomboAutoImports.Infrastructure
         public AppDbContext(DbContextOptions<AppDbContext> options)
             : base(options) { }
 
-        public DbSet<CarModelEntity> CarModels => Set<CarModelEntity>();
+        public DbSet<ModelEntity> Models => Set<ModelEntity>();
+        public DbSet<BrandEntity> Brands => Set<BrandEntity>();
+        public DbSet<SubModelEntity> SubModels => Set<SubModelEntity>();
+        public DbSet<VehicleEntity> Vehicles => Set<VehicleEntity>();
+        public DbSet<UserEntity> Users => Set<UserEntity>();
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            modelBuilder.ApplyConfiguration(new CarModelEntityConfiguration());
+            modelBuilder.ApplyConfiguration(new ModelEntityConfiguration());
+            modelBuilder.ApplyConfiguration(new BrandEntityConfiguration());
+            modelBuilder.ApplyConfiguration(new SubModelEntityConfiguration());
+            modelBuilder.ApplyConfiguration(new VehicleEntityConfiguration());
             modelBuilder.ApplyConfiguration(new UserEntityConfiguration());
             base.OnModelCreating(modelBuilder);
         }
