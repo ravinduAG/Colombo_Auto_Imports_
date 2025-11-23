@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.api\\controllers\\vehiclemanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|solutionrelative:colomboautoimports.api\\controllers\\vehiclemanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.api\\controllers\\carmodelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|solutionrelative:colomboautoimports.api\\controllers\\carmodelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -110,11 +114,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "VehicleManagementController.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\VehicleManagementController.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Api\\Controllers\\VehicleManagementController.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\VehicleManagementController.cs",
+              "RelativeToolTip": "ColomboAutoImports.Api\\Controllers\\VehicleManagementController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:08:04.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "20251116103939_AddVehcileRelatedTables.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Migrations\\20251116103939_AddVehcileRelatedTables.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\Migrations\\20251116103939_AddVehcileRelatedTables.cs",
@@ -127,7 +144,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "VehicleEntityConfiguration.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\VehicleEntityConfiguration.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\VehicleEntityConfiguration.cs",
@@ -140,7 +157,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\AppDbContext.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\AppDbContext.cs",
@@ -153,7 +170,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "CarModelRepository.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Repositories\\CarModelRepository.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\Repositories\\CarModelRepository.cs",
@@ -166,20 +183,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "CarModelsController.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\CarModelsController.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Api\\Controllers\\CarModelsController.cs",
               "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\CarModelsController.cs",
               "RelativeToolTip": "ColomboAutoImports.Api\\Controllers\\CarModelsController.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAYwBQAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-06T12:03:56.294Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "SubModelEntityConfiguration.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\SubModelEntityConfiguration.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\SubModelEntityConfiguration.cs",
@@ -192,7 +209,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "CarModelMappings.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\MappingProfiles\\CarModelMappings.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Api\\MappingProfiles\\CarModelMappings.cs",
@@ -205,7 +222,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "BrandEntityConfiguration.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\BrandEntityConfiguration.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\BrandEntityConfiguration.cs",
@@ -218,7 +235,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "VehicleEntity.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\VehicleEntity.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\VehicleEntity.cs",
@@ -231,7 +248,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "ModelEntityConfiguration.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\ModelEntityConfiguration.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\ModelEntityConfiguration.cs",
@@ -244,7 +261,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "BrandEntity.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\BrandEntity.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\BrandEntity.cs",
@@ -257,7 +274,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "ModelEntity.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\ModelEntity.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\ModelEntity.cs",
@@ -270,7 +287,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "UserEntity.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\UserEntity.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\UserEntity.cs",
@@ -283,7 +300,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "SubModelEntitycs.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\SubModelEntitycs.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\SubModelEntitycs.cs",
@@ -296,7 +313,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Program.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Api\\Program.cs",
@@ -308,7 +325,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "appsettings.json",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\appsettings.json",
               "RelativeDocumentMoniker": "ColomboAutoImports.Api\\appsettings.json",
@@ -320,7 +337,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "CarModelService.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\CarModelService.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core.Services\\CarModelService.cs",
@@ -332,7 +349,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "20251006165857_AddUserTable.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Migrations\\20251006165857_AddUserTable.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\Migrations\\20251006165857_AddUserTable.cs",
@@ -344,7 +361,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "DependencyInjections.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\DependencyInjections.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Api\\DependencyInjections.cs",
@@ -356,7 +373,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "UserEntityConfiguration.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\UserEntityConfiguration.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\UserEntityConfiguration.cs",
@@ -368,7 +385,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "20251006162956_InitialMigration.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Migrations\\20251006162956_InitialMigration.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\Migrations\\20251006162956_InitialMigration.cs",
@@ -380,7 +397,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\Program.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core.Services\\Program.cs",
@@ -392,7 +409,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "ICarModelRepository.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Repositories\\ICarModelRepository.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Interfaces\\Repositories\\ICarModelRepository.cs",
@@ -404,7 +421,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "ICarModelService.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Services\\ICarModelService.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Interfaces\\Services\\ICarModelService.cs",
@@ -416,7 +433,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "CarModelModel.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\CarModelModel.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Models\\CarModelModel.cs",

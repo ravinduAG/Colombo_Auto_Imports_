@@ -3,80 +3,20 @@
   "WorkspaceRootPath": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.api\\controllers\\vehicledetialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|solutionrelative:colomboautoimports.api\\controllers\\vehicledetialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B75CFCA5-8F38-4442-8CE0-D0B561D83597}|ColomboAutoImports.Core.Services\\ColomboAutoImports.Core.Services.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core.services\\vehicledetailsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B75CFCA5-8F38-4442-8CE0-D0B561D83597}|ColomboAutoImports.Core.Services\\ColomboAutoImports.Core.Services.csproj|solutionrelative:colomboautoimports.core.services\\vehicledetailsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\models\\vehicledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\models\\vehicledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\models\\estimationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\models\\estimationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|solutionrelative:colomboautoimports.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.infrastructure\\repositories\\vehicledetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|solutionrelative:colomboautoimports.infrastructure\\repositories\\vehicledetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.infrastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|solutionrelative:colomboautoimports.infrastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|solutionrelative:colomboautoimports.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\models\\branddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\models\\branddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.api\\mappingprofiles\\vehicledetailsmappings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|solutionrelative:colomboautoimports.api\\mappingprofiles\\vehicledetailsmappings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\entities\\modelentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\entities\\modelentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\entities\\submodelentitycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\entities\\submodelentitycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.infrastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|solutionrelative:colomboautoimports.infrastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\interfaces\\repositories\\ivehicledetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\interfaces\\repositories\\ivehicledetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\interfaces\\services\\ivehicledetailsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\interfaces\\services\\ivehicledetailsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\models\\submodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\models\\submodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\models\\modeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\models\\modeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.infrastructure\\repositories\\vehicledetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|solutionrelative:colomboautoimports.infrastructure\\repositories\\vehicledetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.infrastructure\\entityconfigurations\\vehicleentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|solutionrelative:colomboautoimports.infrastructure\\entityconfigurations\\vehicleentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\entities\\vehicleentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\entities\\vehicleentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.infrastructure\\entityconfigurations\\submodelentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -87,6 +27,110 @@
       "RelativeMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|solutionrelative:colomboautoimports.infrastructure\\entityconfigurations\\modelentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.infrastructure\\entityconfigurations\\fueltypeentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|solutionrelative:colomboautoimports.infrastructure\\entityconfigurations\\fueltypeentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.infrastructure\\entityconfigurations\\brandentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|solutionrelative:colomboautoimports.infrastructure\\entityconfigurations\\brandentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75CFCA5-8F38-4442-8CE0-D0B561D83597}|ColomboAutoImports.Core.Services\\ColomboAutoImports.Core.Services.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core.services\\vehicledetailsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75CFCA5-8F38-4442-8CE0-D0B561D83597}|ColomboAutoImports.Core.Services\\ColomboAutoImports.Core.Services.csproj|solutionrelative:colomboautoimports.core.services\\vehicledetailsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75CFCA5-8F38-4442-8CE0-D0B561D83597}|ColomboAutoImports.Core.Services\\ColomboAutoImports.Core.Services.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core.services\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75CFCA5-8F38-4442-8CE0-D0B561D83597}|ColomboAutoImports.Core.Services\\ColomboAutoImports.Core.Services.csproj|solutionrelative:colomboautoimports.core.services\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75CFCA5-8F38-4442-8CE0-D0B561D83597}|ColomboAutoImports.Core.Services\\ColomboAutoImports.Core.Services.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core.services\\estimationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75CFCA5-8F38-4442-8CE0-D0B561D83597}|ColomboAutoImports.Core.Services\\ColomboAutoImports.Core.Services.csproj|solutionrelative:colomboautoimports.core.services\\estimationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\models\\vehicledetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\models\\vehicledetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\models\\submodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\models\\submodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\models\\modeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\models\\modeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\models\\estimationsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\models\\estimationsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\models\\estimationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\models\\estimationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\models\\branddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\models\\branddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\interfaces\\services\\ivehicledetailsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\interfaces\\services\\ivehicledetailsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\interfaces\\services\\iestimationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\interfaces\\services\\iestimationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\interfaces\\repositories\\ivehicledetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\interfaces\\repositories\\ivehicledetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\entities\\vehicleentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\entities\\vehicleentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\entities\\submodelentitycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\entities\\submodelentitycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\entities\\modelentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\entities\\modelentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\entities\\fueltypeentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\entities\\fueltypeentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\entities\\brandentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\entities\\brandentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|solutionrelative:colomboautoimports.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.api\\mappingprofiles\\vehicledetailsmappings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|solutionrelative:colomboautoimports.api\\mappingprofiles\\vehicledetailsmappings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.api\\controllers\\vehicledetialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|solutionrelative:colomboautoimports.api\\controllers\\vehicledetialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.api\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|solutionrelative:colomboautoimports.api\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.api\\controllers\\estimationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|solutionrelative:colomboautoimports.api\\controllers\\estimationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{9C3BDF9C-12F0-42D8-B5CC-197D94344C5A}|ColomboAutoImports.Api\\ColomboAutoImports.Api.csproj|solutionrelative:colomboautoimports.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -95,16 +139,8 @@
       "RelativeMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|solutionrelative:colomboautoimports.infrastructure\\entityconfigurations\\userentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E506C189-D7C6-4B36-9937-D2DA47EC0633}|ColomboAutoImports.Core\\ColomboAutoImports.Core.csproj|solutionrelative:colomboautoimports.core\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.infrastructure\\migrations\\20251006162956_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|solutionrelative:colomboautoimports.infrastructure\\migrations\\20251006162956_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B75CFCA5-8F38-4442-8CE0-D0B561D83597}|ColomboAutoImports.Core.Services\\ColomboAutoImports.Core.Services.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.core.services\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B75CFCA5-8F38-4442-8CE0-D0B561D83597}|ColomboAutoImports.Core.Services\\ColomboAutoImports.Core.Services.csproj|solutionrelative:colomboautoimports.core.services\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{272597A9-3181-43A8-8D84-200FE2802FEB}|ColomboAutoImports.Infrastructure\\ColomboAutoImports.Infrastructure.csproj|e:\\solutions\\colomboautoimports\\colomboautoimports_backed\\colomboautoimports.infrastructure\\migrations\\20251006165857_addusertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -122,193 +158,76 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "VehicleDTO.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\VehicleDTO.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Models\\VehicleDTO.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\VehicleDTO.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core\\Models\\VehicleDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T13:03:25.672Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "EstimationRequest.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\EstimationRequest.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Models\\EstimationRequest.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\EstimationRequest.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core\\Models\\EstimationRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T13:00:38.429Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "VehicleDetialsController.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\VehicleDetialsController.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Api\\Controllers\\VehicleDetialsController.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\VehicleDetialsController.cs",
-              "RelativeToolTip": "ColomboAutoImports.Api\\Controllers\\VehicleDetialsController.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAwwC0AAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T12:03:56.294Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "IVehicleDetailsRepository.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Repositories\\IVehicleDetailsRepository.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Interfaces\\Repositories\\IVehicleDetailsRepository.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Repositories\\IVehicleDetailsRepository.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core\\Interfaces\\Repositories\\IVehicleDetailsRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T11:59:58.837Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ModelEntity.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\ModelEntity.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\ModelEntity.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\ModelEntity.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core\\Entities\\ModelEntity.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAYwAsAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T11:22:33.825Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Program.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Api\\Program.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Program.cs",
-              "RelativeToolTip": "ColomboAutoImports.Api\\Program.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAADMAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T14:07:42.77Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "VehicleDetailsService.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\VehicleDetailsService.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core.Services\\VehicleDetailsService.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\VehicleDetailsService.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core.Services\\VehicleDetailsService.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T12:32:03.194Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "SubModelEntitycs.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\SubModelEntitycs.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\SubModelEntitycs.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\SubModelEntitycs.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core\\Entities\\SubModelEntitycs.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T11:27:41.614Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "VehicleDetailsRepository.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Repositories\\VehicleDetailsRepository.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\Repositories\\VehicleDetailsRepository.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Repositories\\VehicleDetailsRepository.cs",
-              "RelativeToolTip": "ColomboAutoImports.Infrastructure\\Repositories\\VehicleDetailsRepository.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAowBkAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T14:12:01.521Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "BrandDto.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\BrandDto.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Models\\BrandDto.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\BrandDto.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core\\Models\\BrandDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T12:02:47.078Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\AppDbContext.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\AppDbContext.cs",
               "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\AppDbContext.cs",
               "RelativeToolTip": "ColomboAutoImports.Infrastructure\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAwAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T12:20:36.019Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "VehicleDetailsMappings.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\MappingProfiles\\VehicleDetailsMappings.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Api\\MappingProfiles\\VehicleDetailsMappings.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\MappingProfiles\\VehicleDetailsMappings.cs",
-              "RelativeToolTip": "ColomboAutoImports.Api\\MappingProfiles\\VehicleDetailsMappings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAMwAoAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T12:44:25.085Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "IVehicleDetailsService.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Services\\IVehicleDetailsService.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Interfaces\\Services\\IVehicleDetailsService.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Services\\IVehicleDetailsService.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core\\Interfaces\\Services\\IVehicleDetailsService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAkwAoAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T12:06:13.551Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Program.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Program.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Program.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T12:05:04.224Z",
+              "WhenOpened": "2025-11-23T06:43:58.194Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 3,
+              "Title": "VehicleEntityConfiguration.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\VehicleEntityConfiguration.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\VehicleEntityConfiguration.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\VehicleEntityConfiguration.cs",
+              "RelativeToolTip": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\VehicleEntityConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T06:43:49.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SubModelEntityConfiguration.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\SubModelEntityConfiguration.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\SubModelEntityConfiguration.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\SubModelEntityConfiguration.cs",
+              "RelativeToolTip": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\SubModelEntityConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T06:43:48.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FuelTypeEntityConfiguration.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\FuelTypeEntityConfiguration.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\FuelTypeEntityConfiguration.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\FuelTypeEntityConfiguration.cs",
+              "RelativeToolTip": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\FuelTypeEntityConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T06:43:45.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BrandEntityConfiguration.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\BrandEntityConfiguration.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\BrandEntityConfiguration.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\BrandEntityConfiguration.cs",
+              "RelativeToolTip": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\BrandEntityConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T06:43:44.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Program.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\Program.cs",
@@ -321,20 +240,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 2,
+              "Title": "VehicleDetailsRepository.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Repositories\\VehicleDetailsRepository.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\Repositories\\VehicleDetailsRepository.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Repositories\\VehicleDetailsRepository.cs",
+              "RelativeToolTip": "ColomboAutoImports.Infrastructure\\Repositories\\VehicleDetailsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:12:01.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "SubModelDto.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\SubModelDto.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Models\\SubModelDto.cs",
               "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\SubModelDto.cs",
               "RelativeToolTip": "ColomboAutoImports.Core\\Models\\SubModelDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-16T11:55:00.549Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 14,
               "Title": "ModelDto.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\ModelDto.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Models\\ModelDto.cs",
@@ -347,46 +279,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "VehicleEntityConfiguration.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\VehicleEntityConfiguration.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\VehicleEntityConfiguration.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\VehicleEntityConfiguration.cs",
-              "RelativeToolTip": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\VehicleEntityConfiguration.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "VehicleDetails.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\VehicleDetails.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Models\\VehicleDetails.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\VehicleDetails.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Models\\VehicleDetails.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T11:31:42.28Z",
+              "WhenOpened": "2025-11-16T13:03:25.672Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "VehicleEntity.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\VehicleEntity.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\VehicleEntity.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\VehicleEntity.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core\\Entities\\VehicleEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Program.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Program.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Program.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T11:31:15.732Z",
+              "WhenOpened": "2025-11-16T12:05:04.224Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "SubModelEntityConfiguration.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\SubModelEntityConfiguration.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\SubModelEntityConfiguration.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\SubModelEntityConfiguration.cs",
-              "RelativeToolTip": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\SubModelEntityConfiguration.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T11:28:12.452Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 5,
               "Title": "ModelEntityConfiguration.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\ModelEntityConfiguration.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\ModelEntityConfiguration.cs",
@@ -399,7 +318,267 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EstimationSummary.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\EstimationSummary.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Models\\EstimationSummary.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\EstimationSummary.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Models\\EstimationSummary.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T02:19:56.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EstimationService.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\EstimationService.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core.Services\\EstimationService.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\EstimationService.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core.Services\\EstimationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T02:18:01.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\Program.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core.Services\\Program.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\Program.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core.Services\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:23:21.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VehicleDetailsService.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\VehicleDetailsService.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core.Services\\VehicleDetailsService.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\VehicleDetailsService.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core.Services\\VehicleDetailsService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:32:03.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EstimationRequest.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\EstimationRequest.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Models\\EstimationRequest.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\EstimationRequest.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Models\\EstimationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:00:38.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BrandDto.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\BrandDto.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Models\\BrandDto.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Models\\BrandDto.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Models\\BrandDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:02:47.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IVehicleDetailsService.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Services\\IVehicleDetailsService.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Interfaces\\Services\\IVehicleDetailsService.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Services\\IVehicleDetailsService.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Interfaces\\Services\\IVehicleDetailsService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:06:13.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IEstimationService.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Services\\IEstimationService.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Interfaces\\Services\\IEstimationService.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Services\\IEstimationService.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Interfaces\\Services\\IEstimationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T06:42:45.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "VehicleEntity.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\VehicleEntity.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\VehicleEntity.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\VehicleEntity.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Entities\\VehicleEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T04:01:11.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserEntity.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\UserEntity.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\UserEntity.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\UserEntity.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Entities\\UserEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:50:13.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SubModelEntitycs.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\SubModelEntitycs.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\SubModelEntitycs.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\SubModelEntitycs.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Entities\\SubModelEntitycs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:27:41.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ModelEntity.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\ModelEntity.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\ModelEntity.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\ModelEntity.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Entities\\ModelEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:22:33.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FuelTypeEntity.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\FuelTypeEntity.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\FuelTypeEntity.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\FuelTypeEntity.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Entities\\FuelTypeEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T06:41:45.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BrandEntity.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\BrandEntity.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\BrandEntity.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\BrandEntity.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Entities\\BrandEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T06:41:37.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IVehicleDetailsRepository.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Repositories\\IVehicleDetailsRepository.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Interfaces\\Repositories\\IVehicleDetailsRepository.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Interfaces\\Repositories\\IVehicleDetailsRepository.cs",
+              "RelativeToolTip": "ColomboAutoImports.Core\\Interfaces\\Repositories\\IVehicleDetailsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T02:48:42.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "VehicleDetialsController.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\VehicleDetialsController.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Api\\Controllers\\VehicleDetialsController.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\VehicleDetialsController.cs",
+              "RelativeToolTip": "ColomboAutoImports.Api\\Controllers\\VehicleDetialsController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:03:56.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Api\\Controllers\\ReportsController.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "ColomboAutoImports.Api\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T04:18:13.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EstimationController.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\EstimationController.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Api\\Controllers\\EstimationController.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Controllers\\EstimationController.cs",
+              "RelativeToolTip": "ColomboAutoImports.Api\\Controllers\\EstimationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T01:51:28.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "VehicleDetailsMappings.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\MappingProfiles\\VehicleDetailsMappings.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Api\\MappingProfiles\\VehicleDetailsMappings.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\MappingProfiles\\VehicleDetailsMappings.cs",
+              "RelativeToolTip": "ColomboAutoImports.Api\\MappingProfiles\\VehicleDetailsMappings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:44:25.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ColomboAutoImports.Api\\Program.cs",
+              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\Program.cs",
+              "RelativeToolTip": "ColomboAutoImports.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:07:42.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
               "Title": "CarModelEntityConfiguration.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\CarModelEntityConfiguration.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\CarModelEntityConfiguration.cs",
@@ -410,7 +589,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 32,
               "Title": "appsettings.json",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Api\\appsettings.json",
               "RelativeDocumentMoniker": "ColomboAutoImports.Api\\appsettings.json",
@@ -418,35 +597,25 @@
               "RelativeToolTip": "ColomboAutoImports.Api\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-06T14:15:58.76Z"
+              "WhenOpened": "2025-10-06T14:15:58.76Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "UserEntity.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\UserEntity.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core\\Entities\\UserEntity.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core\\Entities\\UserEntity.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core\\Entities\\UserEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T16:50:13.309Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 35,
               "Title": "20251006165857_AddUserTable.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Migrations\\20251006165857_AddUserTable.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\Migrations\\20251006165857_AddUserTable.cs",
               "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Migrations\\20251006165857_AddUserTable.cs",
               "RelativeToolTip": "ColomboAutoImports.Infrastructure\\Migrations\\20251006165857_AddUserTable.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAwAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T16:58:58.39Z"
+              "WhenOpened": "2025-10-06T16:58:58.39Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 33,
               "Title": "UserEntityConfiguration.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\EntityConfigurations\\UserEntityConfiguration.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\UserEntityConfiguration.cs",
@@ -454,11 +623,12 @@
               "RelativeToolTip": "ColomboAutoImports.Infrastructure\\EntityConfigurations\\UserEntityConfiguration.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAiwA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T16:51:56.25Z"
+              "WhenOpened": "2025-10-06T16:51:56.25Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 34,
               "Title": "20251006162956_InitialMigration.cs",
               "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Infrastructure\\Migrations\\20251006162956_InitialMigration.cs",
               "RelativeDocumentMoniker": "ColomboAutoImports.Infrastructure\\Migrations\\20251006162956_InitialMigration.cs",
@@ -466,19 +636,8 @@
               "RelativeToolTip": "ColomboAutoImports.Infrastructure\\Migrations\\20251006162956_InitialMigration.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T16:29:57.03Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\Program.cs",
-              "RelativeDocumentMoniker": "ColomboAutoImports.Core.Services\\Program.cs",
-              "ToolTip": "E:\\Solutions\\ColomboAutoImports\\ColomboAutoImports_backed\\ColomboAutoImports.Core.Services\\Program.cs",
-              "RelativeToolTip": "ColomboAutoImports.Core.Services\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBEAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T16:23:21.398Z"
+              "WhenOpened": "2025-10-06T16:29:57.03Z",
+              "EditorCaption": ""
             }
           ]
         }

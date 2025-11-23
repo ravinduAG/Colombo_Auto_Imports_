@@ -23,6 +23,11 @@ namespace ColomboAutoImports.Infrastructure.EntityConfigurations
                 .WithMany(s => s.Vehicles)
                 .HasForeignKey(v => v.SubModelId)
                 .OnDelete(DeleteBehavior.Cascade);
+
+            builder.HasOne(v => v.FuelType)
+                .WithMany(s => s.Vehicles)
+                .HasForeignKey(v => v.FuelTypeId)
+                .OnDelete(DeleteBehavior.Cascade);
         }
     }
 }

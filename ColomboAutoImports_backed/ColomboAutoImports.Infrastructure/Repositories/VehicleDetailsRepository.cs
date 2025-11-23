@@ -3,6 +3,7 @@ using ColomboAutoImports.Core.Entities;
 using ColomboAutoImports.Core.Interfaces.Repositories;
 using ColomboAutoImports.Core.Models;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Identity.Client;
 
 namespace ColomboAutoImports.Infrastructure.Repositories
 {
@@ -44,6 +45,30 @@ namespace ColomboAutoImports.Infrastructure.Repositories
                 .ToListAsync();
 
             return _mapper.Map<List<SubModelDto>>(subModelEntities);
+        }
+
+        public async Task<EstimationSummary> GetEstimationDetailsAsync(EstimationRequest estimationRequest)
+        {
+            VehicleEntity vehicle = await _context.Vehicles
+                .FirstOrDefaultAsync(v => v.SubModelId == estimationRequest.SubModelId &&
+                                        v.Year == estimationRequest.Year &&
+                                        v.Color == estimationRequest.Color);
+
+            if (vehicle == null) throw new KeyNotFoundException("No vehicle found matching the specified terms");
+
+            FuelTypeEntity fuelType = await _context.FuelTypes
+                                     .FirstOrDefaultAsync(f => f.Id == vehicle.FuelTypeId);
+
+            SubModelEntity subModel = await _context.SubModels.FirstOrDefaultAsync(x => x.Id == estimationRequest.SubModelId);
+
+            if (subModel == null) return null;
+
+            EstimationSummary estimationSummary = _mapper.Map<EstimationSummary>(subModel);
+            estimationSummary.EngineCapacity = vehicle.EngineCapacity;
+            estimationSummary.ChassisId = vehicle.ChassisId;
+            estimationSummary.FuelType = fuelType.Name;
+
+            return estimationSummary;
         }
     }
 }

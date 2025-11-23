@@ -371,3 +371,5 @@ E:\Solutions\ColomboAutoImports\ColomboAutoImports_backed\ColomboAutoImports.Inf
 E:\Solutions\ColomboAutoImports\ColomboAutoImports_backed\ColomboAutoImports.Infrastructure\obj\Debug\net8.0\ColomboAutoImports.Infrastructure.pdb
 E:\Solutions\ColomboAutoImports\ColomboAutoImports_backed\ColomboAutoImports.Infrastructure\obj\Debug\net8.0\ColomboAutoImports.Infrastructure.genruntimeconfig.cache
 E:\Solutions\ColomboAutoImports\ColomboAutoImports_backed\ColomboAutoImports.Infrastructure\obj\Debug\net8.0\ref\ColomboAutoImports.Infrastructure.dll
+E:\Solutions\ColomboAutoImports\ColomboAutoImports_backed\ColomboAutoImports.Infrastructure\bin\Debug\net8.0\BouncyCastle.Crypto.dll
+E:\Solutions\ColomboAutoImports\ColomboAutoImports_backed\ColomboAutoImports.Infrastructure\bin\Debug\net8.0\itextsharp.dll

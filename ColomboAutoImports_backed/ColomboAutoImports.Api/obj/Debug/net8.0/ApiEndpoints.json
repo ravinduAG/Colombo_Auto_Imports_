@@ -1,5 +1,53 @@
 [
   {
+    "ContainingType": "ColomboAutoImports.Api.Controllers.EstimationController",
+    "Method": "Calculate",
+    "RelativePath": "api/Estimation/calculate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "estimationRequest",
+        "Type": "ColomboAutoImports.Core.Models.EstimationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColomboAutoImports.Api.Controllers.ReportsController",
+    "Method": "GetExcel",
+    "RelativePath": "api/Reports/generate-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vehicleDetails",
+        "Type": "ColomboAutoImports.Core.Models.VehicleDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColomboAutoImports.Api.Controllers.ReportsController",
+    "Method": "GeneratePdf",
+    "RelativePath": "api/Reports/generate-pdf",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vehicleDetails",
+        "Type": "ColomboAutoImports.Core.Models.VehicleDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ColomboAutoImports.Api.Controllers.VehicleDetailsController",
     "Method": "GetBrands",
     "RelativePath": "api/VehicleDetails/brands",

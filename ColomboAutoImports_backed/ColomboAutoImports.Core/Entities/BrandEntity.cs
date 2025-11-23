@@ -6,7 +6,6 @@ namespace ColomboAutoImports.Core.Entities
     {
         public int Id { get; set; }
         public string Name { get; set; }
-
         public virtual ICollection<ModelEntity> Models { get; set; }
     }
 

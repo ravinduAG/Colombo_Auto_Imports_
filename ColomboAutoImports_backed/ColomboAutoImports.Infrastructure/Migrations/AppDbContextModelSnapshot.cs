@@ -39,6 +39,24 @@ namespace ColomboAutoImports.Infrastructure.Migrations
                     b.ToTable("Brands");
                 });
 
+            modelBuilder.Entity("ColomboAutoImports.Core.Entities.FuelTypeEntity", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("FuelTypes");
+                });
+
             modelBuilder.Entity("ColomboAutoImports.Core.Entities.ModelEntity", b =>
                 {
                     b.Property<int>("Id")
@@ -70,6 +88,24 @@ namespace ColomboAutoImports.Infrastructure.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<decimal>("BankDocCharge")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("CIF_JPY")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("CIF_LKR")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("ClearingCharges")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("DeliveryCharges")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("ExchangeRate")
+                        .HasColumnType("decimal(18,2)");
+
                     b.Property<int>("ModelId")
                         .HasColumnType("int");
 
@@ -77,6 +113,9 @@ namespace ColomboAutoImports.Infrastructure.Migrations
                         .IsRequired()
                         .HasMaxLength(150)
                         .HasColumnType("nvarchar(150)");
+
+                    b.Property<decimal>("TotalDuty")
+                        .HasColumnType("decimal(18,2)");
 
                     b.HasKey("Id");
 
@@ -112,10 +151,21 @@ namespace ColomboAutoImports.Infrastructure.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<string>("ChassisId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("Color")
                         .IsRequired()
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("EngineCapacity")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int?>("FuelTypeId")
+                        .HasColumnType("int");
 
                     b.Property<int>("SubModelId")
                         .HasColumnType("int");
@@ -124,6 +174,8 @@ namespace ColomboAutoImports.Infrastructure.Migrations
                         .HasColumnType("int");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("FuelTypeId");
 
                     b.HasIndex("SubModelId");
 
@@ -154,11 +206,18 @@ namespace ColomboAutoImports.Infrastructure.Migrations
 
             modelBuilder.Entity("ColomboAutoImports.Core.Entities.VehicleEntity", b =>
                 {
+                    b.HasOne("ColomboAutoImports.Core.Entities.FuelTypeEntity", "FuelType")
+                        .WithMany("Vehicles")
+                        .HasForeignKey("FuelTypeId")
+                        .OnDelete(DeleteBehavior.Cascade);
+
                     b.HasOne("ColomboAutoImports.Core.Entities.SubModelEntity", "SubModel")
                         .WithMany("Vehicles")
                         .HasForeignKey("SubModelId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+
+                    b.Navigation("FuelType");
 
                     b.Navigation("SubModel");
                 });
@@ -166,6 +225,11 @@ namespace ColomboAutoImports.Infrastructure.Migrations
             modelBuilder.Entity("ColomboAutoImports.Core.Entities.BrandEntity", b =>
                 {
                     b.Navigation("Models");
+                });
+
+            modelBuilder.Entity("ColomboAutoImports.Core.Entities.FuelTypeEntity", b =>
+                {
+                    b.Navigation("Vehicles");
                 });
 
             modelBuilder.Entity("ColomboAutoImports.Core.Entities.ModelEntity", b =>

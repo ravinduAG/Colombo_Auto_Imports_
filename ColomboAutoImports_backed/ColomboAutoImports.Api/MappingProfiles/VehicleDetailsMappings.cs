@@ -11,6 +11,7 @@ namespace ColomboAutoImports.Api.MappingProfiles
             CreateMap<BrandEntity, BrandDto>();
             CreateMap<ModelEntity, ModelDto>();
             CreateMap<SubModelEntity, SubModelDto>();
+            CreateMap<SubModelEntity, EstimationSummary>();
         }
     }
 }
